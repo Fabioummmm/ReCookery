@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="stylesdishes.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="shortcut icon" type="imagex/png" href="IMG/11481899-logo.jpg">
+        <script src="scriptdishes.js" defer></script>
+
+        <title> - No-Gluten - </title>
+</head>
+<body>
+  <nav class="navbar">
+    <ul class="menu">
+      <li><a href="file:///C:/Users/Tiago%20F/Desktop/WEB%20receitas/index.html">Home</a></li>
+      <li><a href="#reci">Recipe</a></li>
+      <li><a href="#clo">Clock</a></li>
+      <li><a href="#rev">Reviews</a></li>
+    </ul>
+  </nav>
+    <h1 class="dishes">- Gluten-Free burgers -</h1>
+    <img src="IMG/Burguers.jpg" alt="Burguers" height="300rem" >
+    <br><br><br><br>
+    <table id="reci">
+      <tr>
+        <th class="subtit">Ingredients</th>
+        <th class="subtit">Method</th><br>
+      </tr>
+      <br>
+      <tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>200g</b> raw king prawns, shelled and roughly chopped</td>
+        <td>
+          <b>STEP 1</b><br>
+          
+          Put a quarter of the chopped prawns in a small bowl and set aside, then tip the rest into the bowl of a food processor. Add the spring onion, lemongrass paste, garlic, chilli and coriander, then pulse to a paste. Stir in the reserved chopped prawns and season well.
+        </td>
+      </tr>
+      <tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"> <b>1</b> spring onion, roughly chopped</td>
+        <td>
+          <b>STEP 2</b><br>
+          Form the mixture into two chunky burger patties using dampened hands and set aside on a sheet of baking parchment.
+        </td>
+      </tr>
+      <tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>½</b> 
+             tbsp lemongrass paste</td>
+        <td>
+          <b>STEP 3</b><br>
+          Heat a frying pan over a medium heat and toast the cut sides of the buns until golden. Remove from the pan and set aside on two plates. Drizzle in the oil and, once shimmering, cook the prawn patties for <b>3-4</b> mins on each side, covering with a lid on for the final minute, until golden and cooked through.
+        </td>
+      </tr>
+      <tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>2</b>  garlic cloves, grated</td>
+        <td>
+          <b>STEP 4</b><br>
+          Meanwhile, combine the cucumber ribbons with the lime juice and a pinch of salt. Set aside.
+
+        </td>
+      </tr>
+      <tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>½</b> 
+            red chilli, finely chopped</td>
+        <td>
+            <b>STEP 5</b><br>
+            Spread the vegan mayo over the base of each burger bun, if using, then top with a prawn pattie, some cucumber pickle and the bun tops. 
+  
+          </td>
+        
+      <tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>10g</b> coriander, roughly chopped</td>
+      </tr>
+      <tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>2</b>gluten-free burger buns</td>
+      </tr>
+      <tr></tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>1</b>tbsp sunflower oil</td>
+      </tr>
+      <tr></tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>½</b> cucumber, peeled into ribbons</td>
+      </tr>
+      <tr></tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>1</b> lime, juiced</td>
+      </tr>
+      </tr>
+      
+    </table>
+
+    <div class="timer-container" id="clo">
+      <h2>Recipe Timer</h2>
+   
+      <div class="input-fields">
+        <label for="hours">Hours:</label>
+        <input type="number" id="hours" min="0" value="0">
+   
+        <label for="minutes">Minutes:</label>
+        <input type="number" id="minutes" min="0" value="0">
+   
+        <label for="seconds">Seconds:</label>
+        <input type="number" id="seconds" min="0" value="0">
+      </div>
+   
+      <div class="timer-display" id="timerDisplay">00:00:00</div>
+   
+      <div class="controls">
+        <button id="startBtn">Start Timer</button>
+        <button id="pauseBtn" disabled>Pause Timer</button>
+        <button id="resetBtn" disabled>Reset Timer</button>
+        <button id="stopSoundBtn">Stop Sound</button>
+      </div>
+  
+      <!-- Audio element to play sound when timer reaches zero -->
+      <audio id="alarmSound" src="Sound/clock-sound---alarm.mp4" preload="auto"></audio>
+    </div>
+  
+    <br><br>
+    <p class="titfood" id="rev"> ~ Reviews ~</p>
+
+    <div id="Coments" class="comments-container">
+      <h3>Comments & Ratings</h3>
+  
+      <!-- Form to submit new comment and rating -->
+      <div class="comment-form">
+          <input type="text" id="comment-name" placeholder="Your name" required>
+          <textarea id="comment-text" placeholder="Leave your comment here" required></textarea>
+  
+          <div class="star-rating">
+            <span class="star" data-value="1">★</span>
+            <span class="star" data-value="2">★</span>
+            <span class="star" data-value="3">★</span>
+            <span class="star" data-value="4">★</span>
+            <span class="star" data-value="5">★</span>
+          </div>
+          
+          <button onclick="submitComment()">Submit</button>
+      </div>
+  
+      <!-- Container to display comments -->
+      <div id="comments-list"></div>
+      <button id="view-more-btn" onclick="viewMoreComments()" style="display:none;">View More &#8595;</button>
+  </div>
+
+
+
+
+  <p class="com" id="down"> ~ Download ~</p>
+
+  <p style="text-align: center; width: 55rem;">😉 In case you want to see our recipes later, but you don't have wifi, just download the page and check it out then 😉</p>
+  <div class="down" >
+  <button onclick="downloadAsPDF()">Download PDF</button>
+  </div>
+  
+  
+  
+ 
+
+
+</body>
+</html>
+
+
+
+
+

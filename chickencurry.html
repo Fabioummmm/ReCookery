@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="stylesdishes.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="shortcut icon" type="imagex/png" href="IMG/11481899-logo.jpg">
+        <script src="scriptdishes.js" defer></script>
+
+        <title> - No-Gluten - </title>
+</head>
+<body>
+  <nav class="navbar">
+    <ul class="menu">
+      <li><a href="file:///C:/Users/Tiago%20F/Desktop/WEB%20receitas/index.html">Home</a></li>
+      <li><a href="#reci">Recipe</a></li>
+      <li><a href="#clo">Clock</a></li>
+      <li><a href="#rev">Reviews</a></li>
+    </ul>
+  </nav>
+    <h1 class="dishes">- Gluten-Free Chicken Curry -</h1>
+    <img src="IMG/chicken curry.jpg" alt="Burguers" height="300rem" >
+    <br><br><br><br>
+    <table id="reci">
+      <tr>
+        <th class="subtit">Ingredients</th>
+        <th class="subtit">Method</th><br>
+      </tr>
+      <br>
+      <tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>1</b> tbsp ghee</td>
+        <td>
+          <b>STEP 1</b><br>
+          Heat the ghee in a large frying pan over a medium heat. Cook the onion for <b>4-5</b> minutes, or until just softened.
+        </td>
+      </tr>
+      <tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"> <b>1</b> onion, finely diced</td>
+        <td>
+          <b>STEP 2</b><br>
+          Stir in the garlic, cumin, ground coriander, chilli powder and turmeric, and cook for a further minute until aromatic.
+        </td>
+      </tr>
+      <tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>3</b> 
+            cloves garlic, finely chopped</td>
+        <td>
+          <b>STEP 3</b><br>
+          Transfer the onion mixture to the slow cooker and stir in the ginger and chicken along with the tomatoes and chickpeas. Season and cook for <b>2-3</b> hours on high or <b>4</b> hours on low, or until the chicken is cooked through.
+        </td>
+      </tr>
+      <tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>1 ½</b>  tsp ground cumin</td>
+        <td>
+          <b>STEP 4</b><br>
+          Once cooked, stir through half the coriander and all the lime juice. Season to taste. Serve with brown rice and a dollop of yogurt, and scatter the remaining coriander on top.
+
+        </td>
+      </tr>
+      <tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>2</b> 
+            tsp mild chilli powder</td>
+      <tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>15g</b> ginger, peeled and grated</td>
+      </tr>
+      <tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>600g</b>chicken breast, diced</td>
+      </tr>
+      <tr></tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>400g</b>chopped tomatoes, fresh or canned</td>
+      </tr>
+      <tr></tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>400g</b>can chickpeas, rinsed and drained a small bunch coriander, roughly chopped</td>
+      </tr>
+      <tr></tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>½</b> lime, juiced</td>
+      </tr>
+      </tr>
+      <tr></tr>
+      <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>600g</b> steamed brown rice, to serve natural yogurt, to serve
+      </td>
+    </tr>
+    </tr>
+    
+    </table>
+
+    <div class="timer-container" id="clo">
+      <h2>Recipe Timer</h2>
+   
+      <div class="input-fields">
+        <label for="hours">Hours:</label>
+        <input type="number" id="hours" min="0" value="0">
+   
+        <label for="minutes">Minutes:</label>
+        <input type="number" id="minutes" min="0" value="0">
+   
+        <label for="seconds">Seconds:</label>
+        <input type="number" id="seconds" min="0" value="0">
+      </div>
+   
+      <div class="timer-display" id="timerDisplay">00:00:00</div>
+   
+      <div class="controls">
+        <button id="startBtn">Start Timer</button>
+        <button id="pauseBtn" disabled>Pause Timer</button>
+        <button id="resetBtn" disabled>Reset Timer</button>
+        <button id="stopSoundBtn">Stop Sound</button>
+      </div>
+  
+      <!-- Audio element to play sound when timer reaches zero -->
+      <audio id="alarmSound" src="Sound/clock-sound---alarm.mp4" preload="auto"></audio>
+    </div>
+  
+    <br><br>
+    <p class="titfood" id="rev"> ~ Reviews ~</p>
+
+    <div id="Coments" class="comments-container">
+      <h3>Comments & Ratings</h3>
+  
+      <!-- Form to submit new comment and rating -->
+      <div class="comment-form">
+          <input type="text" id="comment-name" placeholder="Your name" required>
+          <textarea id="comment-text" placeholder="Leave your comment here" required></textarea>
+  
+          <div class="star-rating">
+            <span class="star" data-value="1">★</span>
+            <span class="star" data-value="2">★</span>
+            <span class="star" data-value="3">★</span>
+            <span class="star" data-value="4">★</span>
+            <span class="star" data-value="5">★</span>
+          </div>
+          
+          <button onclick="submitComment()">Submit</button>
+      </div>
+  
+      <!-- Container to display comments -->
+      <div id="comments-list"></div>
+      <button id="view-more-btn" onclick="viewMoreComments()" style="display:none;">View More &#8595;</button>
+  </div>
+
+
+
+
+  <p class="com" id="down"> ~ Download ~</p>
+
+  <p style="text-align: center; width: 55rem;">😉 In case you want to see our recipes later, but you don't have wifi, just download the page and check it out then 😉</p>
+  <div class="down" >
+  <button onclick="downloadAsPDF()">Download PDF</button>
+  </div>
+  
+  
+  
+  
+  
+
+
+
+
+</body>
+</html>
+
+
+
+
+

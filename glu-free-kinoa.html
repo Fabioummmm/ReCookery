@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="stylesdishes.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="shortcut icon" type="imagex/png" href="IMG/11481899-logo.jpg">
+        <script src="scriptdishes.js" defer></script>
+
+        <title> - No-Gluten - </title>
+</head>
+<body>
+  <nav class="navbar">
+    <ul class="menu">
+      <li><a href="file:///C:/Users/Tiago%20F/Desktop/WEB%20receitas/index.html">Home</a></li>
+      <li><a href="#reci">Recipe</a></li>
+      <li><a href="#clo">Clock</a></li>
+      <li><a href="#rev">Reviews</a></li>
+    </ul>
+  </nav>
+    <h1 class="dishes">- Gluten-Free Quinoa with Black Beans -</h1>
+    <img src="IMG/quimoa.jfif" alt="Beef stroganoff" height="300rem" >
+    <br><br><br><br>
+    <table id="reci">
+      <tr>
+        <th class="subtit">Ingredients</th>
+        <th class="subtit">Method</th><br>
+      </tr>
+      <br>
+      <tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>1</b> cup uncooked quinoa</td>
+        <td>
+          <b>STEP 1</b><br>
+          
+Rinse quinoa thoroughly by placing in a fine-mesh strainer and holding under cold running water until water runs clear; drain well.
+        </td>
+      </tr>
+      <tr>
+        <td> <input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>2</b> cups gluten-free chicken or vegetable broth</td>
+        <td>
+          <b>STEP 2</b><br>
+          In <b>2</b>-quart saucepan, heat broth to boiling. Add quinoa; reduce heat to low. Cover; simmer <b>15</b> to <b>20</b> minutes or until liquid is absorbed.
+        </td>
+      </tr>
+      <tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>1/2</b> 
+          cup frozen whole kernel corn, thawed</td>
+        <td>
+          <b>STEP 3</b><br>
+          Fluff quinoa with fork. Stir in remaining ingredients. Cook uncovered about <b>3</b> minutes, stirring occasionally, until thoroughly heated.
+        </td>
+      </tr>
+      <tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>1</b> small tomato, chopped (1/2 cup)</td>
+        <td>
+          <b>STEP 4</b><br>
+          If you like avocado, slice <b>1</b> on top of the food, it will give it a incredible flavor.
+
+        </td>
+      </tr>
+      <tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>1/4</b> 
+          cup chopped fresh cilantro</td>
+      </tr>
+      <tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>4</b> medium green onions, chopped (1/4 cup)</td>
+      </tr>
+      <tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>1</b>tablespoon fresh lime juice</td>
+      </tr>
+      <tr></tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>1</b>clove garlic, finely chopped</td>
+      </tr>
+      <tr></tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>1/4</b> teaspoon salt</td>
+      </tr>
+      <tr></tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>1</b> avocado sliced (if you want to)</td>
+      </tr>
+      </tr>
+    </table>
+
+    <div class="timer-container" id="clo">
+      <h2>Recipe Timer</h2>
+   
+      <div class="input-fields">
+        <label for="hours">Hours:</label>
+        <input type="number" id="hours" min="0" value="0">
+   
+        <label for="minutes">Minutes:</label>
+        <input type="number" id="minutes" min="0" value="0">
+   
+        <label for="seconds">Seconds:</label>
+        <input type="number" id="seconds" min="0" value="0">
+      </div>
+   
+      <div class="timer-display" id="timerDisplay">00:00:00</div>
+   
+      <div class="controls">
+        <button id="startBtn">Start Timer</button>
+        <button id="pauseBtn" disabled>Pause Timer</button>
+        <button id="resetBtn" disabled>Reset Timer</button>
+        <button id="stopSoundBtn">Stop Sound</button>
+      </div>
+  
+      <!-- Audio element to play sound when timer reaches zero -->
+      <audio id="alarmSound" src="Sound/clock-sound---alarm.mp4" preload="auto"></audio>
+    </div>
+  
+    <br><br>
+    <p class="titfood" id="rev"> ~ Reviews ~</p>
+
+    <div id="Coments" class="comments-container">
+      <h3>Comments & Ratings</h3>
+  
+      <!-- Form to submit new comment and rating -->
+      <div class="comment-form">
+          <input type="text" id="comment-name" placeholder="Your name" required>
+          <textarea id="comment-text" placeholder="Leave your comment here" required></textarea>
+  
+          <div class="star-rating">
+            <span class="star" data-value="1">★</span>
+            <span class="star" data-value="2">★</span>
+            <span class="star" data-value="3">★</span>
+            <span class="star" data-value="4">★</span>
+            <span class="star" data-value="5">★</span>
+          </div>
+          
+          <button onclick="submitComment()">Submit</button>
+      </div>
+  
+      <!-- Container to display comments -->
+      <div id="comments-list"></div>
+      <button id="view-more-btn" onclick="viewMoreComments()" style="display:none;">View More &#8595;</button>
+  </div>
+
+
+
+
+
+  <p class="com" id="down"> ~ Download ~</p>
+
+  <p style="text-align: center; width: 55rem;">😉 In case you want to see our recipes later, but you don't have wifi, just download the page and check it out then 😉</p>
+  <div class="down" >
+  <button onclick="downloadAsPDF()">Download PDF</button>
+  </div>
+  
+  
+  
+  
+  
+
+
+</body>
+</html>
+
+
+
+
+

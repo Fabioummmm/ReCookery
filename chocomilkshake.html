@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="stylesdishes.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="shortcut icon" type="imagex/png" href="IMG/11481899-logo.jpg">
+        <script src="scriptdishes.js" defer></script>
+
+        <title> - Drinks - </title>
+</head>
+<body>
+  <nav class="navbar">
+    <ul class="menu">
+      <li><a href="file:///C:/Users/Tiago%20F/Desktop/WEB%20receitas/index.html">Home</a></li>
+      <li><a href="#reci">Recipe</a></li>
+      <li><a href="#clo">Clock</a></li>
+      <li><a href="#rev">Reviews</a></li>
+    </ul>
+  </nav>
+    <h1 class="dishes">- Milk Shake Chocolate        -</h1>
+    <img src="IMG/milkshakechoco.png" alt="Grandma´s Lemon cupcakes" height="300rem" >
+    <br><br><br><br>
+    <table id="reci">
+      <tr>
+        <th class="subtit">Ingredients</th>
+        <th class="subtit">Method</th><br>
+      </tr>
+      <br>
+      <tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>1</b> tbsp chocolate hazelnut spread (optional)</td>
+        <td>
+          <b>STEP 1</b><br>
+          Load the back of a teaspoon with a little of the chocolate spread and spread it in a long line from the bottom of the inside of the glass to the top. Put the rest of the chocolate spread into a bowl in the microwave or in a small saucepan over a low heat. Warm through for a few seconds just until runny and set aside.
+        </td>
+      </tr>
+      <tr>
+        <td> <input type="checkbox" id="vehicle1" name="vehicle1" value="Bike">
+           <b>250ml</b> semi-skimmed milk oranges</td>
+        <td>
+          <b>STEP 2</b><br>
+          
+          Put the milk and chocolate ice cream into a blender. Whizz everything up until smooth then pour into your prepared glass.
+
+        </td>
+      </tr>
+      <tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>2scoops</b> 
+            chocolate ice creams
+</td>
+        <td>
+          <b>STEP 3</b><br>
+          Top with a layer of the marshmallows and a spoonful of whipped cream. Decorate with a drizzle of the warmed chocolate spread and a few toasted hazelnuts. Serve immediately with a straw.
+        </td>
+      </tr>
+      <tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>5</b>  
+            marshmallows</td>
+      </tr>
+      <tr>
+
+      </tr>
+                <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike">
+                    <b>30ml</b>  double cream, whipped
+                </td>
+              </tr>
+              <tr>
+      <tr>
+        <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>1tsp</b> 
+            toasted hazelnuts, chopped
+ 
+    </tr>
+                <td><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"><b>1</b> 
+                    sliced ​​apple on top if you want </td>
+      
+    
+    </table>
+
+    <div class="timer-container" id="clo">
+      <h2>Recipe Timer</h2>
+   
+      <div class="input-fields">
+        <label for="hours">Hours:</label>
+        <input type="number" id="hours" min="0" value="0">
+   
+        <label for="minutes">Minutes:</label>
+        <input type="number" id="minutes" min="0" value="0">
+   
+        <label for="seconds">Seconds:</label>
+        <input type="number" id="seconds" min="0" value="0">
+      </div>
+   
+      <div class="timer-display" id="timerDisplay">00:00:00</div>
+   
+      <div class="controls">
+        <button id="startBtn">Start Timer</button>
+        <button id="pauseBtn" disabled>Pause Timer</button>
+        <button id="resetBtn" disabled>Reset Timer</button>
+        <button id="stopSoundBtn">Stop Sound</button>
+      </div>
+  
+      <!-- Audio element to play sound when timer reaches zero -->
+      <audio id="alarmSound" src="Sound/clock-sound---alarm.mp4" preload="auto"></audio>
+    </div>
+
+    <br><br>
+    <p class="titfood" id="rev"> ~ Reviews ~</p>
+
+    <div id="Coments" class="comments-container">
+      <h3>Comments & Ratings</h3>
+  
+      <!-- Form to submit new comment and rating -->
+      <div class="comment-form">
+          <input type="text" id="comment-name" placeholder="Your name" required>
+          <textarea id="comment-text" placeholder="Leave your comment here" required></textarea>
+  
+          <div class="star-rating">
+            <span class="star" data-value="1">★</span>
+            <span class="star" data-value="2">★</span>
+            <span class="star" data-value="3">★</span>
+            <span class="star" data-value="4">★</span>
+            <span class="star" data-value="5">★</span>
+          </div>
+          
+          <button onclick="submitComment()">Submit</button>
+      </div>
+  
+      <!-- Container to display comments -->
+      <div id="comments-list"></div>
+      <button id="view-more-btn" onclick="viewMoreComments()" style="display:none;">View More &#8595;</button>
+  </div>
+
+
+
+
+  <p class="com" id="down"> ~ Download ~</p>
+
+  <p style="text-align: center; width: 55rem;">😉 In case you want to see our recipes later, but you don't have wifi, just download the page and check it out then 😉</p>
+  <div class="down" >
+  <button onclick="downloadAsPDF()">Download PDF</button>
+  </div>
+  
+  
+  
+  
+
+
+
+</body>
+</html>
+
+
+
+
+
